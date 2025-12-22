@@ -1,4 +1,4 @@
-public class PriorityExample { // تم تغيير اسم الكلاس من Example1 لتجنب التكرار
+public class PriorityExample { 
     public static void main(String[] args) {
         Thread t1 = new Thread(() -> System.out.println("Thread 1 Priority: " +
                 Thread.currentThread().getPriority())); //

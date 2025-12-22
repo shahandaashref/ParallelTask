@@ -16,11 +16,11 @@ public class MultiExecutor {
             thread.start(); //
         }
         System.out.println("All tasks started concurrently.");
-        // يمكنك إضافة منطق join هنا إذا كنت تريد الانتظار حتى تنتهي جميع المهام
+        
     }
 
     public static void main(String[] args) {
-        // مثال لاستخدام MultiExecutor
+   
         List<Runnable> tasks = new ArrayList<>();
         tasks.add(() -> System.out.println("Task 1 executed by " + Thread.currentThread().getName()));
         tasks.add(() -> System.out.println("Task 2 executed by " + Thread.currentThread().getName()));
